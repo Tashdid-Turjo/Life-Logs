@@ -81,6 +81,7 @@
     ➤ It's Okay to Not Be Okay (F) (8.5/10)
     ➤ King the Land (F) (8.5/10)
     ➤ Kingdom (F) (4/10)
+    ➤ Love's Ambition (F) (8/10)
     ➤ Lovely Runner (F) (6/10)
     ➤ Marco Polo (S1) (6/10)
     ➤ Mouse (F) (9/10)
