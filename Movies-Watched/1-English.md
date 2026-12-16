@@ -76,6 +76,7 @@
       ➤ Fantastic Four (2005) (7/10)
       ➤ Fantastic Four: Rise of the Silver Surfer (2007) (5/10)
       ➤ Fantastic Four (2015) (4/10)
+      ➤ The Fantastic Four: First Steps (2025) (7/10)
     ➤ Guardians of the Galaxy:
       ➤ Guardians of the Galaxy (2014) (6/10)
       ➤ Guardians of the Galaxy Vol. 2 (2017) (6/10)
