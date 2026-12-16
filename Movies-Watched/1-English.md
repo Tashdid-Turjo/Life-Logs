@@ -346,7 +346,7 @@
     ➤ Cult of Chucky (All) (6/10)
     ➤ Evil Dead (2013), Evil Dead Rise (2023), Evil Dead Burn (2026) (8/10)
     ➤ Immaculate (6/10)
-    ➤ Insidious (7/10)
+    ➤ Insidious (upto 2026) (7/10)
     ➤ IT (6/10)
     ➤ Lights Out (5/10)
     ➤ Lullaby (7/10)
