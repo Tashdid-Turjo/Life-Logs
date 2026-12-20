@@ -131,6 +131,7 @@
     ➤ Aranyak (F) (9/10)
     ➤ Aspirants (F) (7/10)
     ➤ Asur (F) (9/10)
+    ➤ Betaal (F) (8/10)
     ➤ Delhi Crime (F) (7/10)
     ➤ Flames (F) (6/10)
     ➤ House of Secrets (F) (5/10)
