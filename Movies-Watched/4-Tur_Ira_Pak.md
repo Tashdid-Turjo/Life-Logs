@@ -19,8 +19,9 @@
     
 ### SERIES(F = Full, S1 = Only Season 1 Watched, S1- = Only Season 1 Released & Watched):
     ➤ Aşk Laftan Anlamaz (F) (8/10)
+    ➤ Dar-e-Nijaat (Till Ep40-  (8/10)
     ➤ Kabhi Main Kabhi Tum (F) (8/10)
     ➤ Kurulus Osman (S1Ep12) (5/10)
     ➤ Rise of Empires: Ottoman (F) (9/10)
-    ➤ Sultan Sulaiman (F) (6/10)
+    ➤ Sultan Sulaiman (S1) (6/10)
     ➤ Tere Bin (F) (6/10)
