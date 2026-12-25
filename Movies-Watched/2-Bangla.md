@@ -28,6 +28,7 @@
     ➤ Deyaler Desh (2/10)
     ➤ Dohon (7/10)
     ➤ Domm: Until the Last Breath (2026) (6.5/10)
+    ➤ Golam Mamun (S1- (8/10)
     ➤ Gumnaami (4/10)
     ➤ Hawa (8/10)
     ➤ Hemlock Society (4/10)
