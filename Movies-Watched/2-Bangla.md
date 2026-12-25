@@ -1,7 +1,7 @@
 ## Bangla (Bangladesh, Kolkata):
 ### All Genres:
     ➤ Adhunik Bangla Hotel (7/10)
-    ➤ AKA (4/10)
+    ➤ AKA (2025) (4/10)
     ➤ Alen Shopon (8/10)
     ➤ Ami Ki Tumi (7/10)
     ➤ Amalnama (6/10)
