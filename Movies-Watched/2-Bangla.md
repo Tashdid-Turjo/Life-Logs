@@ -10,6 +10,7 @@
     ➤ Aynabaji (8/10)
     ➤ Baaji (2/10)
     ➤ Baishe Srabon, Dwitiyo Purush (9/10)
+    ➤ Beauty and the Bullet (2019) (2/10)
     ➤ Bela Seshe (9/10)
     ➤ Bohemian Ghora (2/10)
     ➤ Bonolota Express (2026) (9/10)
