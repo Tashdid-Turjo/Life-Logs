@@ -16,7 +16,8 @@
     ➤ Munafiq (8/10)
     ➤ Pemandi Jenazah / The Corpse Washer (7/10)
     ➤ Qodrat (8/10)
-    ➤ Satan's Slaves / Pengabdi Setan (1, 2) (7/10), (2/10)
+    ➤ Satan's Slaves / Pengabdi Setan (1, 2) (7/10) (2/10)
+    ➤ Sihir Tanah Kubur / Grave Soil Sorcery / Graveyard Dirt Curse (2026) (7/10)
     ➤ Sijjin (2023) (7/10) [copy of siccin]
     ➤ Siksa Neraka / Hell's Torture (7/10) [about afterlife]
     ➤ Tenung by Risa Saraswati & Dimasta (2025) (7/10)
