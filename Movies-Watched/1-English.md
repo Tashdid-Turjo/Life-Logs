@@ -125,6 +125,7 @@
       ➤ Avengers: Infinity War (2018) (9/10)
       ➤ Avengers: Endgame (2019) (9/10)
       ➤ Deadpool & Wolverine (2024) (8/10)
+      ➤ Avengers: Doomsday (2026) (5/10)
     
 ### DC/JUSTICE LEAGUE/ACTION/Movie, Anime, Series:
     ➤ Batman:
