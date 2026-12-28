@@ -25,3 +25,4 @@
     ➤ Rise of Empires: Ottoman (F) (9/10)
     ➤ Sultan Sulaiman (S1) (6/10)
     ➤ Tere Bin (F) (6/10)
+    ➤ Yemin / Oath / The Promise (S1Ep1) (7/10)
