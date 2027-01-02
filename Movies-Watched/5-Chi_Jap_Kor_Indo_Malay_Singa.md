@@ -1,4 +1,4 @@
-## China(Mandarin), Taiwan(Taiwanese), Japan(Japanese), S.Korea(Korean), Indonesia(Indonesian), Malaysia(Malay), Singapore(Malay):
+## China(Mandarin), Hong Kong(Cantonese), (Taiwan(Mandarin), Japan(Japanese), S.Korea(Korean), Indonesia(Indonesian), Malaysia(Malay), Singapore(Malay):
     
 ### HORROR:
     ➤ Bayi Ajaib / Miracle Baby (7/10) 🇮🇩
